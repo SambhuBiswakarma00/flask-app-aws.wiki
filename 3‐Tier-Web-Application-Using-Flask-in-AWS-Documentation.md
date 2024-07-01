@@ -119,5 +119,7 @@ Setting your credentials for use by Terraform can be done in a number of ways, b
 ## Deployment and Hosting
 The Flask application and associated AWS infrastructure are deployed and hosted on the AWS cloud platform. The infrastructure is provisioned using Terraform, allowing for automated and repeatable deployment processes.
 
+## Results
+
 ## Conclusion
 This project demonstrates the seamless integration of Flask web applications with various AWS services for scalable, reliable, and cost-effective hosting and management of web applications. By following the provided documentation and resources, developers can deploy similar applications on the AWS platform efficiently and securely.
