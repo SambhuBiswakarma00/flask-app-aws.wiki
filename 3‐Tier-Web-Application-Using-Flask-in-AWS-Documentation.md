@@ -1,5 +1,3 @@
-# 3-Tier Flask Application with AWS
-
 ## Overview
 This project aims to showcase the development and deployment of a web application using Flask, a Python micro-framework, along with various AWS services for hosting and managing the application infrastructure. The application allows users to upload user's data in RDS, files in S3 and S3 object's metadata in DynamoDB. From infrastructure provisioning to application deployment, everything is automated using Terraform.
 
